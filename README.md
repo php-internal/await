@@ -12,7 +12,7 @@
 
 <br />
 
-Async/await for PHP 8.1+.
+Await
 
 > [!NOTE]
 > The package is at an early stage: there is no code yet.
