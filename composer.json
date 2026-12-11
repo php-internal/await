@@ -1,0 +1,38 @@
+{
+    "name": "await/await",
+    "type": "library",
+    "description": "Async/await for PHP",
+    "keywords": [
+        "await",
+        "async",
+        "promise",
+        "fiber",
+        "concurrency"
+    ],
+    "homepage": "https://github.com/php-internal/await",
+    "license": "BSD-3-Clause",
+    "authors": [
+        {
+            "name": "Aleksei Gagarin",
+            "homepage": "https://github.com/roxblnfk"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/php-internal/await/issues",
+        "source": "https://github.com/php-internal/await"
+    },
+    "funding": [
+        {
+            "type": "boosty",
+            "url": "https://boosty.to/roxblnfk"
+        }
+    ],
+    "require": {
+        "php": ">=8.1"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
