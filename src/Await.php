@@ -14,7 +14,7 @@ interface Await
      *
      * Awaits awaited await.
      *
-     * @param Await<T> $await
+     * @param Await<T> $await Awaited await.
      * @return Await<T>
      */
     public function await(Await $await): Await;
